@@ -1,0 +1,26 @@
+# Privacy Policy for ARC RAIDERS Event Tracker Bot
+
+## Data Collected
+- User IDs: Stored when users subscribe to event notifications
+- Guild (Server) IDs: Stored for server-specific configuration
+- Channel IDs: Stored for event posting and fallback notification channels
+
+## How Data is Used
+- User IDs are used to send direct message notifications for events
+- Guild and Channel IDs are used to post event updates in your configured channels
+
+## Data Storage
+- All data is stored locally
+- No data is shared with third parties
+- No message content is stored or logged
+- No user activity is tracked across servers
+
+## Data Removal
+Users can remove their data by:
+- Using `/removeall` or `/removespecific` commands
+- Contacting the bot developer directly
+
+Server admins can remove server data by running `/setup reset`
+
+## Contact
+For any privacy concerns, contact the bot developer at [@0x1f8] on Discord.
